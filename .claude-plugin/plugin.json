@@ -9,6 +9,5 @@
   "homepage": "https://github.com/jakebromberg/claude-code-focus-hooks",
   "repository": "https://github.com/jakebromberg/claude-code-focus-hooks",
   "license": "MIT",
-  "keywords": ["focus", "productivity", "reminders", "breaks", "calendar", "todos"],
-  "hooks": "./hooks/hooks.json"
+  "keywords": ["focus", "productivity", "reminders", "breaks", "calendar", "todos"]
 }
