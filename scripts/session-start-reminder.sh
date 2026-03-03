@@ -8,5 +8,8 @@ TIMER_FILE="$HOME/.claude/.focus-reminder-time"
 date +%s > "$TIMER_FILE"
 
 cat <<'EOF'
-Before diving in -- take a moment to check your calendar and todo list for today. What needs your attention? Is there anything time-sensitive coming up?
+Before responding to the user's first message, gently remind them to:
+1. Check their calendar -- any meetings or deadlines coming up?
+2. Glance at their todo list -- are they working on the right thing?
+Keep it brief and friendly. Then respond to whatever they asked.
 EOF
