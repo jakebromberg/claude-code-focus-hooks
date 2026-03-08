@@ -13,15 +13,19 @@ A Claude Code plugin that helps you stay focused during coding sessions with gen
 
 ## Installation
 
-```
-claude /install-plugin https://github.com/jakebromberg/claude-code-focus-hooks
+```bash
+curl -fsSL https://raw.githubusercontent.com/jakebromberg/claude-code-focus-hooks/main/scripts/install.sh | bash
 ```
 
-Or from the Claude Code CLI:
+Or clone and run locally:
 
+```bash
+git clone https://github.com/jakebromberg/claude-code-focus-hooks.git
+cd claude-code-focus-hooks
+./scripts/install.sh
 ```
-claude plugin install https://github.com/jakebromberg/claude-code-focus-hooks
-```
+
+Restart Claude Code after installing.
 
 ## Configuration
 
@@ -45,14 +49,14 @@ Timer state is stored at `~/.claude/.focus-reminder-time`.
 
 ## Uninstall
 
-```
-claude plugin uninstall focus-hooks
+```bash
+curl -fsSL https://raw.githubusercontent.com/jakebromberg/claude-code-focus-hooks/main/scripts/uninstall.sh | bash
 ```
 
-To clean up the timer state file:
+Or from a local clone:
 
 ```bash
-rm ~/.claude/.focus-reminder-time
+./scripts/uninstall.sh
 ```
 
 ## License
